@@ -1,0 +1,2 @@
+# PennyfulSupport
+Support for Pennyful
