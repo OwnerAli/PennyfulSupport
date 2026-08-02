@@ -1,0 +1,47 @@
+name: Bug Report
+description: Report a problem with Pennyful
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to '...'
+        2. Tap on '...'
+        3. See error
+    validations:
+      required: false
+
+  - type: input
+    id: device
+    attributes:
+      label: Device / OS
+      placeholder: e.g. iPhone 14, iOS 18.1
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: e.g. 1.2.0
+    validations:
+      required: false
+
+  - type: textarea
+    id: sample
+    attributes:
+      label: Sample file / screenshot (optional)
+      description: Drag and drop a screenshot, screen recording, or sample data file here if it helps illustrate the issue.
+    validations:
+      required: false
